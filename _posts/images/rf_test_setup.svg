@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315b83"/></marker></defs>
+<rect width="1200" height="430" fill="#f7f9fc"/><text x="600" y="42" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#17324d">Automated RF / Microwave Test Station</text>
+<g font-family="Arial" text-anchor="middle" font-size="17">
+<g fill="#e7f0fa" stroke="#315b83" stroke-width="2">
+<rect x="35" y="105" width="185" height="82" rx="12"/><rect x="265" y="105" width="185" height="82" rx="12"/><rect x="495" y="105" width="185" height="82" rx="12"/><rect x="725" y="105" width="185" height="82" rx="12"/><rect x="955" y="105" width="210" height="82" rx="12"/>
+</g>
+<g fill="#17324d"><text x="127" y="139">Signal Generator</text><text x="127" y="164" font-size="14">RF stimulus</text><text x="357" y="139">DUT / Radio</text><text x="357" y="164" font-size="14">Transceiver / PA / LNA</text><text x="587" y="139">RF Switching</text><text x="587" y="164" font-size="14">Attenuators / Couplers</text><text x="817" y="139">Measurement</text><text x="817" y="164" font-size="14">VSA / SA / VNA / Power</text><text x="1060" y="139">Test Controller</text><text x="1060" y="164" font-size="14">PC / Framework</text></g>
+<g stroke="#315b83" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M220 146 H260"/><path d="M450 146 H490"/><path d="M680 146 H720"/><path d="M910 146 H950"/></g>
+<rect x="180" y="260" width="840" height="105" rx="14" fill="#fff3dc" stroke="#c28b2c" stroke-width="2"/>
+<text x="600" y="292" fill="#6d4b12" font-size="19" font-weight="bold">Software and Data Layer</text>
+<text x="600" y="324" fill="#6d4b12" font-size="16">VISA / SCPI drivers  •  Test sequencing  •  Signal analysis  •  Limits / verdicts</text>
+<text x="600" y="349" fill="#6d4b12" font-size="16">Results database  •  HTML / PDF reports  •  CI/CD regression</text>
+<path d="M1060 187 V230 H600 V255" stroke="#c28b2c" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+</g></svg>
