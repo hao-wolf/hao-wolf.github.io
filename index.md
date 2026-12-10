@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-Electronics & Systems Engineer | RF & Wireless Communications | Embedded Systems | System Integration & Verification | Software Test Automation
+Electronics & Systems Engineering | RF & Wireless Communications | Embedded Systems | System Integration & Verification | Software Test Automation
 
 Throughout my career, I have worked on a diverse range of technologies and engineering projects, including radio communications, RF/microwave systems, optical detection, embedded computing, and high-performance electronic systems. My experience spans the full engineering lifecycle, from requirements analysis and system architecture to hardware/software integration, validation, troubleshooting, and performance optimization.
 
