@@ -11,9 +11,6 @@ I enjoy learning new technologies, exploring innovative engineering solutions, a
 
 I am always interested in connecting with engineering professionals, technology innovators, and organizations working on challenging projects in electronics, communications, embedded systems, and software engineering.
 ## [AI and Cognitive](./ai.html)
-- [Thinking，fast and slow](./_posts/thinking_slow_and_fast_bilingual.html)
-
-- [Understand challenges posted by AI, Use powerful AI to find and fix security problems before attackers do.](./_posts/harness_engineering_bilingual.html)
 
 ## RF, mmWave detector technologies
 - [Radio Signals Literature Review.](./_posts/Radio Signals Literature Review.html).
