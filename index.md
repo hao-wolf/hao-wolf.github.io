@@ -10,9 +10,9 @@ I have a strong passion for combining hardware and software engineering to solve
 I enjoy learning new technologies, exploring innovative engineering solutions, and collaborating with multidisciplinary teams to turn complex ideas into reliable, practical products.
 
 I am always interested in connecting with engineering professionals, technology innovators, and organizations working on challenging projects in electronics, communications, embedded systems, and software engineering.
-## [AI and Cognitive](./ai.html)
+## [1. AI and Cognitive](./ai.html)
 
-## [RF, mmWave detector technologies](./rf.html)
+## [2. RF, mmWave detector technologies](./rf.html)
 
 
 ## Linux Kernel, drivers, and Modules
