@@ -12,9 +12,8 @@ I enjoy learning new technologies, exploring innovative engineering solutions, a
 I am always interested in connecting with engineering professionals, technology innovators, and organizations working on challenging projects in electronics, communications, embedded systems, and software engineering.
 ## [AI and Cognitive](./ai.html)
 
-## RF, mmWave detector technologies
-- [Radio Signals Literature Review.](./_posts/Radio Signals Literature Review.html).
-- [RF Test Framework.](./_posts/index_rf.html).
+## [RF, mmWave detector technologies](./rf.html)
+
 
 ## Linux Kernel, drivers, and Modules
 - [Rebuilding a Stable Linux Kernel Environment for Driver Development](./_posts/multi-kernel.md).
