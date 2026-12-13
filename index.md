@@ -16,7 +16,6 @@ I am always interested in connecting with engineering professionals, technology 
 
 ## [3. Linux Kernel, drivers, and Modules](./linux.html)
 
-## [4. FPGA and in-design instrumentation(ILA)] (./fpga.html)
-A serial of articles about FPGA simulation, testbench, and IP instrumentation.
+## [4. FPGA and in-design instrumentation(ILA)](./fpga.html)
 
-## [5. CI/CD, docker, build, cross compiling] (./ci.html)
+## [5. CI/CD, docker, build, cross compiling](./ci.html)
