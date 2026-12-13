@@ -14,11 +14,9 @@ I am always interested in connecting with engineering professionals, technology 
 
 ## [2. RF, mmWave detector technologies](./rf.html)
 
+## [3. Linux Kernel, drivers, and Modules](./linux.html)
 
-## Linux Kernel, drivers, and Modules
-- [Rebuilding a Stable Linux Kernel Environment for Driver Development](./_posts/multi-kernel.md).
-
-## FPGA and in-design instrumentation(ILA)
+## [4. FPGA and in-design instrumentation(ILA)] (./fpga.html)
 A serial of articles about FPGA simulation, testbench, and IP instrumentation.
 
-## CI/CD, docker, build, cross compiling
+## [5. CI/CD, docker, build, cross compiling] (./ci.html)
