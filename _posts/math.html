@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工程数学 | Engineering Mathematics</title>
+<style>
+:root { color-scheme: light; --ink:#202938; --muted:#64748b; --accent:#285f8f; --paper:#fff; --bg:#f2f5f8; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.75 system-ui,-apple-system,"Segoe UI",Arial,"Noto Sans SC",sans-serif; }
+header { background:linear-gradient(135deg,#173b5c,#347aa3); color:white; padding:42px 20px 34px; text-align:center; }
+header h1 { margin:0 0 8px; font-size:clamp(1.8rem,4vw,2.6rem); line-height:1.25; }
+header p { margin:0; opacity:.9; }
+.toolbar { display:flex; justify-content:center; gap:8px; margin:22px auto 0; }
+button { border:1px solid rgba(255,255,255,.65); border-radius:999px; padding:9px 19px; background:transparent; color:white; font-size:15px; cursor:pointer; }
+button[aria-pressed="true"] { background:white; color:#173b5c; font-weight:700; }
+main { max-width:900px; margin:28px auto; padding:0 18px 40px; }
+.section { background:var(--paper); border-radius:14px; padding:24px 30px; margin:0 0 18px; box-shadow:0 4px 18px rgba(20,40,60,.06); }
+h2 { color:var(--accent); font-size:1.35rem; margin:0 0 16px; padding-bottom:10px; border-bottom:1px solid #e5edf3; }
+p { margin:10px 0; }
+.subhead { font-weight:700; margin-top:18px; }
+.section p:not(.subhead) { color:#3e4b5b; }
+.summary { background:#e8f1f7; border-left:4px solid var(--accent); border-radius:10px; padding:18px 22px; margin-top:22px; }
+.summary h2 { border:0; padding:0; margin:0 0 8px; }
+footer { text-align:center; color:var(--muted); font-size:13px; padding:0 16px 28px; }
+body[data-lang="zh"] .lang.en, body[data-lang="en"] .lang.zh { display:none; }
+@media (max-width:600px) { .section { padding:20px; } header { padding-top:32px; } }
+</style>
+</head>
+<body data-lang="zh">
+<header>
+  <h1>工程数学</h1>
+  <p>Engineering Mathematics</p>
+  <div class="toolbar" role="group" aria-label="Language selector">
+    <button id="zhBtn" type="button" aria-pressed="true" onclick="setLanguage('zh')">中文</button>
+    <button id="enBtn" type="button" aria-pressed="false" onclick="setLanguage('en')">English</button>
+  </div>
+</header>
+<main>
+
+      <section class="section">
+        <div class="lang zh">
+          <h2>一、</h2>
+          <p class=""></p>
+        </div>
+        <div class="lang en">
+          <h2>1. </h2>
+          <p class=""></p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="lang zh">
+          <h2>二、</h2>
+          <p class="subhead"></p>
+        </div>
+        <div class="lang en">
+          <h2>2. </h2>
+          <p class="subhead"></p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="lang zh">
+          <h2>三、</h2>
+          <p class=""></p>
+        </div>
+        <div class="lang en">
+          <h2>3. </h2>
+          <p class=""></p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="lang zh">
+          <h2>四、</h2>
+          <p class=""></p>
+        </div>
+        <div class="lang en">
+          <h2>4. </h2>
+          <p class=""></p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="lang zh">
+          <h2>五、</h2>
+          <p class=""></p>
+        </div>
+        <div class="lang en">
+          <h2>5. </h2>
+          <p class=""></p>
+        </div>
+      </section>
+  <section class="summary">
+    <div class="lang zh">
+      <h2>📌总结：</h2>
+      <p></p>
+    </div>
+    <div class="lang en">
+      <h2>📌Summary</h2>
+      <p></p>
+    </div>
+  </section>
+
+  <div class="back">
+        <a href="../index.html">← Back to Home</a>
+  </div>
+
+</main>
+<footer>Language / 语言：use the buttons above to switch between Chinese and English.</footer>
+<script>
+function setLanguage(lang) {
+  document.body.dataset.lang = lang;
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.getElementById('zhBtn').setAttribute('aria-pressed', String(lang === 'zh'));
+  document.getElementById('enBtn').setAttribute('aria-pressed', String(lang === 'en'));
+}
+</script>
+<footer>
+  <p>&copy; 2026. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
